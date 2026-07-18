@@ -1,0 +1,2 @@
+# Authentication is intentionally not stored here.
+# Set OKTA_ORG_NAME, OKTA_BASE_URL, and OKTA_API_TOKEN as environment variables.
